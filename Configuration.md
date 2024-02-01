@@ -1,7 +1,7 @@
-Neutron comes with the configurator.py python script. This can be used to create a config.json for Neutron.
+Neutron comes with the ``configurator.py`` python script. This can be used to create a config.json for Neutron.
 
 ## What exactly does configurator.py do?
-configurator.py clears and creates a build directory on each run and creates a file called config.json in the build directory. config.json contains the settings for the application. It then copies the src directory into the build directory. Finally, it copies the build.py build script into the build directory.
+``configurator.py`` clears and creates a build directory on each run and creates a file called config.json in the build directory. config.json contains the settings for the application. It then copies the src directory into the build directory. Finally, it copies the build.py build script into the build directory.
 
 ## configurator.py usage
 ```
@@ -16,7 +16,7 @@ options:
                         of this program.
 ```
 
-## configurator.py options
+## Configuration using configurator.py
 The following prompts guide you through the creation of your application. These prompts will be skipped with the ``-c`` option.
 ### Application Name
 ```

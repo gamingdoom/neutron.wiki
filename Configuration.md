@@ -40,7 +40,8 @@ The path to an svg with your application's logo. If it's a relative path, you ne
 ```
 List of lowercase platform names to build for (example: ["linux", "appimage", "windows"])
 ```
-A json list of platform names. Each string in the list must be a shell script in ``src/scripts/build``.
+A json list of platform names. Each string in the list must be a shell script in ``src/scripts/build``. To build all platforms, use:
+[linux, appimage, linux-aarch64, appimage-aarch64, mac-arm, mac-intel, windows]
 
 ### Extensions
 ```
